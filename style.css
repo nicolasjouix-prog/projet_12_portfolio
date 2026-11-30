@@ -1,5 +1,27 @@
 /******* GENERAL *******/
+:root {
+  --ff-gold: #e09f3e;
+  --ff-cyan: #5bc0be;
+  --ff-dark: #5b5b5b;
+  --ff-glow: 0 0 8px var(--ff-cyan), 0 0 14px #ffffff;
+  --nav-offset: 24px;
+}
+
 /* spacing on all sections */
+body {
+  font-family: "Cinzel", serif;
+  background-color: #0b132b;
+  color: #f4f1de;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Cinzel", serif;
+  color: var(--ff-gold);
+  letter-spacing: 1.5px;
+}
+
 #about,
 #skills,
 #portfolio,
@@ -19,14 +41,16 @@
 
 /* display background dark color on navbar scroll */
 .navbarScroll.navbarDark {
-  background-color: #5b5b5b;
+  background-color: var(--ff-dark);
 }
 
 /* hero background image */
 .bgimage {
   height: 100vh;
   max-height: 900px;
-  background: url("images/image1.jpg");
+  background:
+    linear-gradient(rgba(11, 19, 43, 0.35), rgba(11, 19, 43, 0.85)),
+    url("images/image1.jpeg");
   background-size: cover;
   position: relative;
 }
@@ -98,4 +122,6 @@
   color: #198754;
 }
 
-/* footer */
+#contact a {
+  text-decoration: none;
+}
