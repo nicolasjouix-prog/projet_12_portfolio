@@ -74,14 +74,11 @@ function createPortfolioFromJSON() {
         const card = document.createElement("div");
         card.classList.add("col-lg-4", "mt-4");
         card.innerHTML = `
-                    <div class="card portfolioContent">
+                    <a href="${item.link}" class="card portfolioContent" target="_blank" rel="noopener noreferrer">
                     <img class="card-img-top" alt="${item.title}" src="./images/${item.image}" style="width:100%"/>
                     <div class="card-body">
                         <h4 class="card-title">${item.title}</h4>
                         <p class="card-text">${item.text}</p>
-                        <div class="text-center">
-                            <a href="${item.link}" class="btn btn-success">Lien</a>
-                        </div>
                     </div>
                 </div>
                 `;
