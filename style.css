@@ -45,6 +45,18 @@ a:hover {
   padding-bottom: 4rem;
 }
 
+.logo {
+  width: 10%;
+}
+
+.navbar-brand {
+  width: 50%;
+}
+
+.navbarScroll {
+  background-color: white;
+}
+
 /* display background dark color on navbar scroll */
 .navbarScroll.navbarDark {
   background-color: var(--ff-dark);
@@ -138,4 +150,11 @@ a:hover {
 
 #contact a {
   text-decoration: none;
+}
+
+/* Empêche le menu de se replier/scintiller sur ordinateur */
+#navbarSupportedContent.collapsing {
+  height: auto !important;
+  display: flex !important;
+  transition: none !important;
 }
