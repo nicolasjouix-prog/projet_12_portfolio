@@ -1,20 +1,22 @@
 [
-    {
-        "image": "image1.png",
-        "title": "Booki",
-        "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
-        "link": "#"
-    },
-    {
-        "image": "image2.png",
-        "title": "Mon Vieux grimoire",
-        "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
-        "link": "#"
-    },
-    {
-        "image": "image3.png",
-        "title": "Kasa",
-        "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
-        "link": "#"
-    }
+  {
+    "image": "image1.png",
+    "title": "Booki",
+    "text": "Intégration en HTML/CSS de la page d'accueil d'un site de réservation d'hébergements et d'activités, d'après des maquettes Figma mobile, tablette et desktop. Compétences : design responsive, création de composants d'interface, respect d'une maquette et d'un cahier des charges.",
+    "link": "https://github.com/nicolasjouix-prog/projet_2_booki"
+  },
+
+  {
+    "image": "image2.png",
+    "title": "Sophie Bluel",
+    "text": "Développement front-end en JavaScript d'un site d'architecte d'intérieur connecté à une API : galerie de travaux, page de connexion administrateur et modale d'upload de médias. Compétences : manipulation du DOM, événements utilisateurs, appels API, versionnement Git/GitHub.",
+    "link": "https://github.com/nicolasjouix-prog/Projet_7"
+  },
+
+  {
+    "image": "image3.png",
+    "title": "Kasa",
+    "text": "Développement front-end d'une application de location de logements avec React, Vite et React Router : galerie, menus déroulants, navigation entre pages et affichage des données d'une API. Compétences : composants React, routage, design responsive, code de qualité avec peu de dépendances.",
+    "link": "https://github.com/nicolasjouix-prog/Projet_8"
+  }
 ]

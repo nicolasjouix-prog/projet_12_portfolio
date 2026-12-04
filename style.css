@@ -107,9 +107,17 @@ h3 {
   border: 1px solid #008000;
 }
 
+.col-lg-8 p {
+  text-align: justify;
+}
+
+.card-body {
+  height: 320px;
+}
+
 /* portfolio */
 #portfolio p {
-  text-align: center;
+  text-align: justify;
 }
 
 /* contact */
