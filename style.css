@@ -69,6 +69,18 @@ a:hover {
   color: white !important;
 }
 
+.navbarScroll.navbarDark .navbar-toggler-icon {
+  filter: invert(1);
+}
+
+.navbarScroll.navbarDark .navbar-toggler {
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.navbar-toggler {
+  box-shadow: none !important;
+}
+
 /* hero background image */
 .bgimage {
   height: 100vh;
