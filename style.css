@@ -1,6 +1,6 @@
 /******* GENERAL *******/
 :root {
-  --ff-gold: #e09f3e;
+  --ff-gold: #735017;
   --ff-cyan: #5bc0be;
   --ff-dark: #5b5b5b;
   --ff-glow: 0 0 8px var(--ff-cyan), 0 0 14px #ffffff;
@@ -14,7 +14,10 @@ body {
   color: #f4f1de;
 }
 
-h1,
+h1 {
+  color: var(--ff-cyan);
+}
+
 h2,
 h3 {
   font-family: "Cinzel", serif;
@@ -62,13 +65,17 @@ a:hover {
   background-color: var(--ff-dark);
 }
 
+.navbarScroll.navbarDark .nav-link {
+  color: white !important;
+}
+
 /* hero background image */
 .bgimage {
   height: 100vh;
   max-height: 900px;
   background:
     linear-gradient(rgba(11, 19, 43, 0.35), rgba(11, 19, 43, 0.85)),
-    url("images/image1.jpeg");
+    url("images/background.webp");
   background-size: cover;
   position: relative;
 }
@@ -155,6 +162,5 @@ a:hover {
 /* Empêche le menu de se replier/scintiller sur ordinateur */
 #navbarSupportedContent.collapsing {
   height: auto !important;
-  display: flex !important;
   transition: none !important;
 }
