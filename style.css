@@ -60,6 +60,14 @@ a:hover {
   background-color: white;
 }
 
+.text {
+  white-space: pre-line;
+}
+
+.description {
+  white-space: pre-line;
+}
+
 /* display background dark color on navbar scroll */
 .navbarScroll.navbarDark {
   background-color: var(--ff-dark);

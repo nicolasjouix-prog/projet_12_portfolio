@@ -2,21 +2,27 @@
   {
     "image": "image1.webp",
     "title": "Booki",
-    "text": "Intégration en HTML/CSS de la page d'accueil d'un site de réservation d'hébergements et d'activités, d'après des maquettes Figma mobile, tablette et desktop. Compétences : design responsive, création de composants d'interface, respect d'une maquette et d'un cahier des charges.",
+    "text": "Intégration en HTML/CSS de la page d'accueil d'un site de réservation d'hébergements et d'activités, d'après des maquettes Figma mobile, tablette et desktop.\nCompétences : design responsive, création de composants d'interface, respect d'une maquette et d'un cahier des charges.",
     "link": "https://github.com/nicolasjouix-prog/projet_2_booki"
   },
 
   {
     "image": "image2.webp",
     "title": "Sophie Bluel",
-    "text": "Développement front-end en JavaScript d'un site d'architecte d'intérieur connecté à une API : galerie de travaux, page de connexion administrateur et modale d'upload de médias. Compétences : manipulation du DOM, événements utilisateurs, appels API, versionnement Git/GitHub.",
+    "text": "Développement front-end en JavaScript d'un site d'architecte d'intérieur connecté à une API : galerie de travaux, page de connexion administrateur et modale d'upload de médias.\nCompétences : manipulation du DOM, événements utilisateurs, appels API, versionnement Git/GitHub.",
     "link": "https://github.com/nicolasjouix-prog/Projet_7"
   },
 
   {
     "image": "image3.webp",
     "title": "Kasa",
-    "text": "Développement front-end d'une application de location de logements avec React, Vite et React Router : galerie, menus déroulants, navigation entre pages et affichage des données d'une API. Compétences : composants React, routage, design responsive, code de qualité avec peu de dépendances.",
+    "text": "Développement front-end d'une application de location de logements avec React, Vite et React Router : galerie, menus déroulants, navigation entre pages et affichage des données d'une API.\nCompétences : composants React, routage, design responsive, code de qualité avec peu de dépendances.",
     "link": "https://github.com/nicolasjouix-prog/Projet_8"
+  },
+  {
+    "image": "image5.webp",
+    "title": "TOMSEN",
+    "text": "Élaboration d'une stratégie de test pour une application métier : analyse et revue des exigences fonctionnelles, identification des anomalies, définition de la stratégie de test et préparation d'un cahier de recette.\nCompétences : analyse des exigences, détection d'anomalies, conception de scénarios de test, priorisation des tests, rédaction de livrables QA et préparation de campagnes de recette.",
+    "link": "https://nicolasjouix-prog.github.io/strategie_projet11/"
   }
 ]

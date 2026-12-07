@@ -77,8 +77,8 @@ function createPortfolioFromJSON() {
                     <a href="${item.link}" class="card portfolioContent" target="_blank" rel="noopener noreferrer">
                     <img class="card-img-top" alt="${item.title}" src="./images/${item.image}" style="width:100%"/>
                     <div class="card-body">
-                        <h4 class="card-title">${item.title}</h4>
-                        <p class="card-text">${item.text}</p>
+                        <h3 class="card-title">${item.title}</h3>
+                        <p class="card-text description">${item.text}</p>
                     </div>
                 </div>
                 `;
