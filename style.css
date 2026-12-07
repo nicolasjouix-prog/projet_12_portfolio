@@ -145,7 +145,7 @@ a:hover {
 .card-title {
   text-align: center;
 }
-.card:hover .skillsIcon {
+.card:hover {
   color: #008000;
 }
 .skillsText:hover {
@@ -158,6 +158,13 @@ a:hover {
 
 .card-body {
   height: 320px;
+}
+
+.card-body:hover {
+  color: #008000;
+}
+.portfolioContent:hover {
+  border: 1px solid #008000;
 }
 
 /* portfolio */
