@@ -1,16 +1,16 @@
 [
   {
-    "image": "html-css.jpg",
+    "image": "html-css.png",
     "title": "HTML - CSS",
     "text": "Intégration d’interfaces responsives et accessibles, utilisation de maquettes Figma, développement d’animations CSS"
   },
   {
-    "image": "js.jpg",
+    "image": "js.png",
     "title": "javascript",
     "text": "Manipulation du DOM, création d’éléments dynamiques, gestion de données de formulaires"
   },
   {
-    "image": "react.jpg",
+    "image": "react.svg",
     "title": "React",
     "text": "Création d’applications React, création de composants et manipulation de leur état"
   },
