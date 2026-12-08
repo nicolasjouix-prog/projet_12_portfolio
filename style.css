@@ -81,12 +81,27 @@ a:hover {
   filter: invert(1);
 }
 
+.navbar-toggler[aria-expanded="true"] {
+  border-width: 2px;
+}
+
 .navbarScroll.navbarDark .navbar-toggler {
   border-color: rgba(255, 255, 255, 0.5);
 }
 
 .navbar-toggler {
   box-shadow: none !important;
+}
+
+.nav-link:hover,
+.link-light:hover {
+  font-weight: bold;
+}
+
+a.contactColumn:hover,
+a.contactColumn:hover h3,
+a.contactColumn:hover i {
+  font-weight: bold;
 }
 
 /* hero background image */
@@ -134,9 +149,7 @@ a:hover {
   height: 150px;
   object-fit: contain;
 }
-#skills p {
-  text-align: justify;
-}
+
 .skillsIcon {
   font-size: 36px;
   text-align: center;
@@ -152,10 +165,6 @@ a:hover {
   border: 1px solid #008000;
 }
 
-.col-lg-8 p {
-  text-align: justify;
-}
-
 .card-body {
   height: 320px;
 }
@@ -168,9 +177,6 @@ a:hover {
 }
 
 /* portfolio */
-#portfolio p {
-  text-align: justify;
-}
 
 /* contact */
 .contactColumn {
