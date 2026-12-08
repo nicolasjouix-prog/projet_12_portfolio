@@ -26,7 +26,10 @@ Ce projet a été audité et validé selon les standards du web :
 - **Google Lighthouse (Desktop) :** Performance **98/100** | Accessibilité **100/100** | Bonnes pratiques **100/100** | SEO **100/100**
 - **Google Lighthouse (Mobile) :** Performance **79/100** | Accessibilité **100/100** | Bonnes pratiques **100/100** | SEO **100/100**
 
-📄 **Rapports détaillés :** [Rapport Lighthouse Desktop](assets/audits/lighthouse-desktop.html) | [Rapport Lighthouse Mobile](assets/audits/lighthouse-mobile.html)
+📄 **Rapports détaillés :**
+
+- [Consulter le rapport Lighthouse Desktop](https://nicolasjouix-prog.github.io/projet_12_portfolio/assets/audits/lighthouse-desktop.html)
+- [Consulter le rapport Lighthouse Mobile](https://nicolasjouix-prog.github.io/projet_12_portfolio/assets/audits/lighthouse-mobile.html)
 
 ### Captures d'écran des audits
 
