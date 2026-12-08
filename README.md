@@ -1,6 +1,6 @@
-# [Portfolio de JOUIX Nicolas]
+# Portfolio de JOUIX Nicolas
 
-Portfolio réalisé dans le cadre de ma formation de testeur logiciel réalisée avec OpenClassrooms. Il présente mes compétences, mes projets et mes coordonnées.
+Portfolio réalisé dans le cadre de ma formation de testeur logiciel avec OpenClassrooms. Il présente mes compétences, mes projets et mes coordonnées.
 
 🔗 **Voir le site en ligne :** [https://nicolasjouix-prog.github.io/projet_12_portfolio/](https://nicolasjouix-prog.github.io/projet_12_portfolio/)
 
@@ -49,7 +49,7 @@ Testé et fonctionnel sur **Google Chrome** et **Mozilla Firefox** (formats ordi
 
 ## 👤 Auteur
 
-**[Votre Prénom Nom]**
+**JOUIX Nicolas**
 
 - GitHub : [@nicolasjouix-prog](https://github.com/nicolasjouix-prog)
 - LinkedIn : [Nicolas JOUIX](https://linkedin.com/in/nicolas-jouix-635951310)
